@@ -1,5 +1,3 @@
-# Linux
-
 # Linux – Terminal & Administration Notes
 
 A personal reference for **Linux terminal commands and administration**,
